@@ -1,0 +1,231 @@
+/* Minimal utility-style CSS to mimic Tailwind-like classes used in the component */
+
+/* Layout */
+.bg-gray-50{background-color:#f7faf9}
+.max-w-sm{max-width:920px;width:100%}
+.mx-auto{margin-left:auto;margin-right:auto}
+.bg-white{background:#ffffff}
+.shadow-lg{box-shadow:0 10px 30px rgba(2,6,23,0.08)}
+
+/* Flex & Grid */
+.flex{display:flex}
+.grid{display:grid}
+.items-center{align-items:center}
+.justify-between{justify-content:space-between}
+.justify-center{justify-content:center}
+.flex-col{flex-direction:column}
+
+/* Responsive helpers (sm = min-width:640px, lg=1024px) */
+@media (min-width:640px){
+  .sm\:flex{display:flex}
+  .sm\:flex-row{flex-direction:row}
+  .sm\:mt-0{margin-top:0}
+  .sm\:max-w-sm{max-width:400px}
+  .sm\:grid-cols-3{grid-template-columns:repeat(3,1fr)}
+  .sm\:flex-row{flex-direction:row}
+  .sm\:block{display:block}
+}
+@media (min-width:1024px){
+  .lg\:grid-cols-4{grid-template-columns:repeat(4,1fr)}
+}
+
+/* Spacing */
+.px-4{padding-left:1rem;padding-right:1rem}
+.py-3{padding-top:0.75rem;padding-bottom:0.75rem}
+.py-4{padding-top:1rem;padding-bottom:1rem}
+.p-2{padding:0.5rem}
+.mt-4{margin-top:1rem}
+.mb-1{margin-bottom:0.25rem}
+.mb-2{margin-bottom:0.5rem}
+.mb-3{margin-bottom:0.75rem}
+.mt-2{margin-top:0.5rem}
+.space-x-2 > * + *{margin-left:0.5rem}
+.space-x-3 > * + *{margin-left:0.75rem}
+.space-x-4 > * + *{margin-left:1rem}
+.space-y-4 > * + *{margin-top:1rem}
+
+/* Borders */
+.border-b{border-bottom:1px solid rgba(0,0,0,0.08)}
+.border-gray-200{border-color:#e6e9ee}
+
+/* Sizing helpers */
+.w-6{width:1.5rem}
+.h-6{height:1.5rem}
+.w-5{width:1.25rem}
+.h-3{height:0.75rem}
+.w-12{width:3rem}
+.h-12{height:3rem}
+.w-16{width:4rem}
+.h-20{height:5rem}
+.w-24{width:6rem}
+.h-20{height:5rem}
+.w-full{width:100%}
+.max-w-xs{max-width:20rem}
+
+/* Typography */
+.text-sm{font-size:0.875rem}
+.text-xs{font-size:0.75rem}
+.text-base{font-size:0.95rem}
+.text-gray-900{color:#111827}
+.text-gray-700{color:#374151}
+.text-gray-600{color:#4b5563}
+.text-gray-500{color:#6b7280}
+.text-gray-400{color:#9ca3af}
+.text-green-500{color:#16a34a}
+.font-semibold{font-weight:600}
+.font-medium{font-weight:500}
+.leading-5{line-height:1.25}
+
+/* Buttons */
+.btn{display:inline-block;border-radius:8px;padding:0.45rem 0.75rem;text-decoration:none}
+.bg-green-500{background:#16a34a;color:#fff}
+.text-white{color:#fff}
+.hover\:bg-green-600:hover{background:#13824a}
+.rounded{border-radius:8px}
+
+/* Hidden / display */
+.hidden{display:none}
+.block{display:block}
+
+/* Utilities */
+.text-center{text-align:center}
+
+/* Grid specifics */
+.grid-cols-1{grid-template-columns:repeat(1,1fr)}
+.grid{gap:1rem}
+
+/* Cards */
+.rounded{border-radius:8px}
+.shadow{box-shadow:0 6px 18px rgba(2,6,23,0.06)}
+
+/* Helpers for stacks */
+.flex-wrap{flex-wrap:wrap}
+.space-y-1 > * + *{margin-top:0.25rem}
+
+/* Specific tweaks used in the component */
+.hidden.sm\:flex{display:none}
+@media (min-width:640px){.hidden.sm\:flex{display:flex}}
+
+/* Image object-fit */
+.object-cover{object-fit:cover}
+
+/* Small text-muted */
+.muted{color:#6b7280}
+
+/* Centered metrics */
+.text-center .text-green-600, .font-semibold.text-green-600{color:#16a34a}
+
+/* Footer spacing */
+.footer-grid{display:flex;flex-wrap:wrap;gap:1rem}
+
+/* input */
+input[type="email"]{border:1px solid #e5e7eb;padding:0.4rem;border-radius:6px}
+
+/* links */
+a.hover\:underline:hover{text-decoration:underline}
+
+/* ensure the root card is vertically centered within the page */
+.bg-gray-50{min-height:100vh;padding:2.5rem 1rem}
+
+/* make images not overflow */
+img{max-width:100%;height:auto}
+
+/* Polished layout overrides - professional & screen-fit */
+.container{max-width:980px;margin:0 auto;padding:0.8rem 1rem}
+
+/* Header tweaks */
+.site-header{background:#ffffff;padding:0.5rem 0;border-bottom:1px solid rgba(16,24,40,0.04)}
+.brand{font-weight:700;color:#0f5132}
+.nav a{color:#334155;margin-left:1rem}
+.nav .btn-primary.small{padding:0.35rem 0.6rem;border-radius:6px}
+
+/* Hero */
+.hero{padding:2rem 0 1.25rem;background:linear-gradient(180deg,#f7fbf9,#ffffff)}
+.hero-grid{display:grid;grid-template-columns:1fr 360px;gap:1.25rem;align-items:center}
+.eyebrow{color:#16a34a;font-weight:600;font-size:0.95rem;margin:0 0 0.35rem}
+.hero h1{font-size:2.1rem;margin:0 0 0.6rem;font-weight:700;color:#0f1724}
+.lead{color:#6b7280;max-width:520px;font-size:1rem}
+.hero-visual img{width:100%;max-width:320px;border-radius:10px;background:linear-gradient(180deg,#e9fff1,#f5fff8);box-shadow:0 8px 30px rgba(16,24,40,0.06)}
+
+/* Clients band */
+.clients{padding:1rem 0}
+.clients-title{text-align:center;color:#111827;margin:0 0 0.5rem;font-weight:600}
+.clients-logos{display:flex;gap:1rem;justify-content:center;align-items:center}
+.logo-pill img{width:64px;height:auto;opacity:0.85}
+.client-logo{width:48px;height:auto;opacity:0.9;margin:0 0.5rem}
+
+/* Header CTA */
+.btn-register{background:#22c55e;color:white;padding:0.5rem 0.9rem;border-radius:8px;font-weight:600;text-decoration:none}
+.btn-register:hover{background:#16a34a}
+
+/* Hero illustration */
+.hero-illustration{max-width:320px;border-radius:8px}
+
+/* Hero dots */
+.hero-dots{margin-top:0.6rem}
+.hero-dots .dot{display:inline-block;width:8px;height:8px;border-radius:9999px;background:rgba(15,23,42,0.12);margin:0 6px}
+.hero-dots .dot.active{background:#16a34a}
+
+/* Features area */
+.features{padding:1.6rem 0 1rem;text-align:center}
+.feature-intro h2{margin:0 0 0.25rem;font-size:1.05rem;color:#111827}
+.feature-intro .muted{margin-bottom:0.8rem}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1rem}
+.card{background:#ffffff;padding:1rem;border-radius:10px;text-align:left;border:1px solid rgba(16,24,40,0.04);box-shadow:0 6px 18px rgba(2,6,23,0.04)}
+.card h3{font-size:1rem;margin-bottom:0.4rem;color:#0f1724}
+.card p{font-size:0.88rem;color:#475569}
+
+/* Highlight / two-column */
+.highlight{padding:1.6rem 0}
+.highlight-grid{display:grid;grid-template-columns:260px 1fr;gap:1rem;align-items:center}
+.highlight-visual img{width:100%;border-radius:10px}
+.highlight-content h3{margin:0 0 0.5rem;font-size:1.05rem;color:#0f1724}
+.highlight-content p{color:#475569}
+
+/* Case / blog grid */
+.case-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.case{background:#fff;padding:0.85rem;border-radius:8px;border:1px solid rgba(16,24,40,0.04)}
+.case img{width:100%;height:110px;object-fit:cover;border-radius:6px}
+
+/* Metrics ribbon */
+.metrics-ribbon{background:#f1f7f3;padding:1rem 0;margin-top:1.5rem;border-top:1px solid rgba(16,24,40,0.02)}
+.metrics{display:flex;gap:1.5rem;justify-content:space-between;max-width:900px;margin:0 auto;padding:0 1rem}
+.metric{text-align:center}
+.metric strong{display:block;color:#16a34a;font-size:1.05rem}
+.metric span{color:#475569;font-size:0.9rem}
+
+/* Footer tweaks */
+.site-footer{padding:1.25rem 0}
+
+/* Responsive behavior */
+@media (max-width:1000px){
+  .hero-grid{grid-template-columns:1fr 280px}
+  .hero-visual img{max-width:260px}
+}
+@media (max-width:800px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{display:flex;justify-content:center;margin-top:0.5rem}
+  .cards{grid-template-columns:1fr}
+  .case-grid{grid-template-columns:1fr}
+  .metrics{flex-direction:column;gap:0.6rem;align-items:center}
+  .clients-logos{flex-wrap:wrap;gap:0.6rem}
+}
+
+/* --- New: big CTA section (centered, large heading) --- */
+.cta-big{background:#f3f6f5;padding:2.25rem 0;text-align:center;margin-top:1.25rem}
+.cta-big h2{font-size:2rem;line-height:1.05;margin:0 0 1rem;color:#102027;font-weight:700}
+.cta-big .btn-register{background:#22c55e;color:#fff;padding:0.6rem 1rem;border-radius:8px}
+.cta-big .btn-register:hover{background:#16a34a}
+
+/* --- New: case card overlay style --- */
+.case{position:relative;overflow:visible}
+.case img{display:block;border-radius:8px}
+.case > h3, .case > p{background:#fff;display:block;max-width:260px;margin: -40px auto 0;padding:0.65rem 0.9rem;border-radius:8px;box-shadow:0 10px 30px rgba(2,6,23,0.06);text-align:center}
+.case > p{margin-top:0.4rem;padding-top:0.5rem;padding-bottom:0.6rem;color:#6b7280}
+
+/* --- Footer polish --- */
+.site-footer{background:#102027;color:#dbeafe;padding:2rem 0}
+.site-footer .brand{color:#dff7ea;font-weight:700}
+.site-footer a{color:rgba(219,234,254,0.8)}
+.site-footer .footer-links a{display:block;margin-bottom:0.5rem}
+.site-footer .social svg{opacity:0.9}
